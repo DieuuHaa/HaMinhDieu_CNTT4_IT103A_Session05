@@ -1,0 +1,27 @@
+main{
+    background-color: #f4f4f9;
+}
+#title_01 {
+    color: #1e90ff;
+    text-align:center;
+    font-family:Arial, Helvetica, sans-serif;
+    margin-bottom:3px;
+}
+p{
+    text-align: center;
+    line-height:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div{
+    line-height: 2;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.title_02{
+    text-decoration: line-through;
+}
+.title_03{
+    font-weight:bold;
+}
+.title_04{
+    letter-spacing:3px;
+}

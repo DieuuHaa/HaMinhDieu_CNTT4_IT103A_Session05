@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+}
+main{
+    background-color: #f4f4f9;
+    color:rgb(65, 107, 233);
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    font-size: 28px;
+}
+p{
+    font-size: 14px;
+}
+.title_0{
+    font-style: italic;
+}
+.title_01{
+    color:red;
+}
+h2{
+    color:rgb(61, 132, 219);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:20px;
+}

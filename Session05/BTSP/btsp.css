@@ -1,0 +1,46 @@
+header{
+    color:aliceblue;
+    background-color: rgb(23, 130, 224);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.title_01{
+    font-style: italic;
+}
+h2{
+    color:rgb(49, 108, 167);
+    font-family:Arial, Helvetica, sans-serif;
+}
+p{
+    font-family:Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+.title_02{
+    color:rgb(51, 176, 225);
+    font-style: italic;
+}
+.title_03{
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.title_03 li:hover{
+    color:rgb(59, 187, 226);
+}
+.title_04{
+    color:rgb(185, 33, 33);
+    font-style: italic;
+}
+#note:hover{
+    color:rgb(7, 94, 97);
+}
+a{
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer{
+    text-align: center;
+    background-color: rgb(23, 130, 224);
+    color:aliceblue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+}

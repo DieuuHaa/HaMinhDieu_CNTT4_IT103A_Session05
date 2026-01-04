@@ -1,0 +1,41 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+h1 {
+    color: #1e90ff;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+div {
+    line-height:2;
+}
+label {
+    display: block; 
+    font-size: 20px;
+    line-height:3;
+}
+input {
+    width: 300px;      
+    padding: 10px;     
+    border: 1px solid #1e90ff; 
+    font-size: 18px;
+    outline: none;   
+}
+textarea {
+    height: 120px;
+    width: 300px;      
+    padding: 10px;     
+    border: 1px solid #1e90ff; 
+    font-size: 18px;
+    outline: none;  
+}
+button {
+    background-color: #00bfff; 
+    color: white;             
+    font-size: 20px;
+    padding: 5px 20px;
+    border: 2px solid black;   
+    cursor: pointer;           
+}

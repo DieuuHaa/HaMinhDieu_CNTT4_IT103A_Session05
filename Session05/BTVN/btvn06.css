@@ -1,0 +1,18 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+main{
+    background-color: rgb(183, 218, 244);
+}
+h2,h3{
+    color:#1e90ff;
+}
+h3{
+    margin-top:10px;
+    margin-bottom:-2cqb;
+}
+.title_01{
+    color:rgb(65, 62, 62);
+}
